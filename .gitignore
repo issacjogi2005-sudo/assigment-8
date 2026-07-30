@@ -1,0 +1,12 @@
+# Dataset files
+*.csv
+
+# Assignment PDF
+Assignment-8(29-30 July).pdf
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Temporary files
+extract_pdf.py
